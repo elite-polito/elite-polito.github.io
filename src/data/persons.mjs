@@ -124,7 +124,7 @@ const people = [
 const alumni = [
     {
         name: 'Tommaso Calò',
-        role: 'Post-Doc at IT University of Copenhagen',
+        role: 'AI/ML Resident at Apple',
         //email: 'tommaso.calo@polito.it',
         img: '/img/people/TommasoCalo.jpeg',
         github: 'tommasocalo',
